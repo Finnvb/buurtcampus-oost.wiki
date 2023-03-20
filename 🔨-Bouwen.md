@@ -3,4 +3,11 @@ Tech-stack
 * NextJS
 * Hygraph
 
-Ik heb besloten om dit project te maken met React en NextJS. Omdat er veel vraag is naar React developers leek het mij een goed idee om te oefenen door dit project te maken met deze frameworks.
+Ik heb besloten om dit project te gaan maken met React en NextJS. Omdat er veel vraag is naar React developers leek het mij een goed idee om te oefenen door dit project te maken met deze frameworks.
+
+React is een populaire UI-library ontwikkeld door Meta(Facebook) waarmee je gemakkelijke en snel interactieve webapps kunt bouwen. Gemakkelijk omdat je components kunt maken. Dit zijn herbruikbare stukjes code die ervoor zorgen dat je project leesbaar en onderhoudbaar blijft. En snel omdat je gebruik maakt van een virtual DOM. De virtual DOM is een kopie van de echte DOM verpakt in een JavaScript-object. Wanneer de DOM verandert, verandert de virtual DOM ook.
+Bij het opnieuw renderen van de UI berekent de VDOM minmale DOM-bewerkingen. Dit zorgt voor een betere performance.
+
+NextJS is een light framework dat bovenop React is gebouwd door Vercel en dat het gemakkelijk maakt om snelle, server-rendered websites te bouwen. NextJS heeft support voor SSR (Server Side Rendering) en SSG(Static Site Generation). Beide zorgen voor een betere performance van je webapplicatie. Ook heeft NextJS automatic Code Splitting wat ook bijdraagt aan de performance. In NextJS is routing gemakkelijk toe te passen door gewoon een nieuw mapje aan te maken in pages.
+
+Hygraph is een headless contentmanagementsysteem waarmee je API's kunt bouwen. Het wordt gebruikt om content te creëren voor webapplicaties. Je gebruikt GraphQL om queries te schrijven. Met deze queries kun je specifieker aangeven wat voor data je precies wilt fetchen van hygraph.
