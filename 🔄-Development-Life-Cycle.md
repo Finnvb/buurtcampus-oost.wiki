@@ -1,0 +1,5 @@
+- [🔎 Analyseren](https://github.com/Finnvb/lets-jam-webapplicatie/wiki/%F0%9F%94%8E-Analyseren)
+- [🎨 Ontwerpen](https://github.com/Finnvb/lets-jam-webapplicatie/wiki/%F0%9F%8E%A8-Ontwerpen)
+- [🔨 Bouwen](https://github.com/Finnvb/lets-jam-webapplicatie/wiki/%F0%9F%94%A8-Bouwen)
+- [🗿 Integreren](https://github.com/Finnvb/lets-jam-webapplicatie/wiki/%F0%9F%97%BF-Integreren)
+- [♨️ Testen](https://github.com/Finnvb/lets-jam-webapplicatie/wiki/%E2%99%A8%EF%B8%8F-Testen)
