@@ -6,5 +6,5 @@ Wireflow doneerpagina
 
 ![20230320_142438](https://user-images.githubusercontent.com/26089533/226354414-2d68a4e0-d55f-4d12-9083-761d2b84dd43.jpg)
 
-![afbeelding](https://user-images.githubusercontent.com/26089533/226356136-51d33bac-5ab7-4f5a-82f1-a7337ec2a073.png)
+![Screenshot 2023-03-20 at 14-39-02 https __buurtcampus-oost vercel app](https://user-images.githubusercontent.com/26089533/226357137-4bed2153-cd9a-4568-8778-86fe68412ef9.png)
 
