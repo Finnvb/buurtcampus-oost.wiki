@@ -1,2 +1,7 @@
-Aangezien er al prototypes waren van de eerstejaarsstudenten heb ik geen Figma design gemaakt voor dit project. Na de analysefase ben ik gelijk begonnen met bouwen. Tijdens het coderen heb ik me gehouden aan de conventies
-die in de [Living Styleguide](https://tolga1999.github.io/look-and-feel-living-styleguide/) staan die de eerstejaars hebben gemaakt.
+Aangezien er al prototypes waren van de eerstejaarsstudenten heb ik geen Figma design gemaakt voor dit project. Wel heb ik een aantal pen en papier schetsen gemaakt van pagina's die nog niet bestonden zoals de doneerpagina. Na de analysefase ben ik gelijk begonnen met bouwen. Tijdens het coderen heb ik me gehouden aan de conventies die in de [Living Styleguide](https://tolga1999.github.io/look-and-feel-living-styleguide/) staan die de eerstejaars hebben gemaakt.
+
+## Pen en papier
+
+Wireflow doneerpagina
+
+![20230320_142438](https://user-images.githubusercontent.com/26089533/226354414-2d68a4e0-d55f-4d12-9083-761d2b84dd43.jpg)
