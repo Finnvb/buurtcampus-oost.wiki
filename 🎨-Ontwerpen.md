@@ -1,1 +1,1 @@
-.
+Aangezien er al prototypes waren van de eerstejaarsstudenten heb ik geen Figma design gemaakt voor dit project. Na de analysefase ben ik gelijk begonnen met bouwen. Tijdens het coderen heb ik me gehouden aan de conventies die in de [Living Styleguide](https://tolga1999.github.io/look-and-feel-living-styleguide/) staan die de eerstejaars hebben gemaakt.
