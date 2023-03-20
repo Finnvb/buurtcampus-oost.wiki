@@ -1,6 +1,6 @@
 Welkom bij de wiki van Plantswap!🪴
 
-* [🔄 Development Life Cycle](https://github.com/Finnvb/lets-jam-webapplicatie/wiki/%F0%9F%94%84-Development-Life-Cycle)
+* [🔄 Development Life Cycle](https://github.com/Finnvb/buurtcampus-oost/wiki/%F0%9F%94%84-Development-Life-Cycle)
 
 
 
