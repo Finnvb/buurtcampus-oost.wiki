@@ -5,6 +5,6 @@ Welkom bij de wiki van Plantswap!🪴
 
 
 ## Navigeer naar:
-* [💻 Code](https://github.com/Finnvb/buurtcampus-oost)
-* [❗ Issues](https://github.com/Finnvb/lets-jam-webapplicatie/issues)
-* [📜 Projects](https://github.com/users/Finnvb/projects/2)
+* [💻 Code](https://github.com/Finnvb/buurtcampus-oost/tree/main/plantswap)
+* [❗ Issues](https://github.com/fdnd-agency/buurtcampus-oost/issues)
+* [📜 Projects](https://github.com/orgs/fdnd-agency/projects/3)
