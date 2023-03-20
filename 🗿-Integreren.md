@@ -1,3 +1,3 @@
 Voor het online zetten van het project heb ik gebruik gemaakt van [Vercel](https://vercel.com/). Het mooie aan Vercel is dat zodra je een commit maakt naar de main branch van je project, Vercel automatisch die veranderingen implementeerd door een nieuwe deployment aan te maken. Op mijn local host werkte Nodemailer maar via de Vercel link niet. Om ervoor te zorgen dat Nodemailer werkt en het sturen van een post-request naar het CMS werkt moest ik een aantal tokens als environment variables meegeven aan Hygraph.
 
-[Live versie](https://lose-your-head-the-client-case-orcin.vercel.app/)
+[Live versie](https://buurtcampus-oost.vercel.app/)
