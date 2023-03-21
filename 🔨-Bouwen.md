@@ -111,3 +111,56 @@ export default OverviewPage;
 
 Bovenin importeer ik componenten zoals de NavBar en de Footer, de graphQLClient object voor het fetchen van data van hygraph en CSS van de overviewpage module. Ik maak een const variabele, graphcms, met als waarde een nieuw GraphQLClient object en geef de endpoint URL mee om verbinding te maken met de API. Ook maak ik een const variabele genaamd QUERY met een GET query voor naam, slug en foto's van alle stekjes. 
 In getStaticProps() wordt er een request gestuurd naar graphcms met als parameter QUERY. De waarde hiervan wordt in variabele stekjes gestopt. Vervolgens geef ik aan dat ik stekjes als prop wil gebruiken. Met getStaticProps() wordt de pagina statisch gegenereerd via de server (SSG). Met SSG wordt er één request gestuurd bij build time. Om ervoor te zorgen dat de gebruiker altijd de nieuwste content te zien krijgt gebruik ik de revalidate prop. Met de revalidate prop schakel ik ISG (Incremental Static Regeneration) in. Hiermee wordt er elke 30 seconden een nieuwe request gestuurd naar de server. Omdat ik stekjes als prop heb meegegeven kan ik met de map functie van elk stekje de naam, slug en foto genereren in HTML.
+
+```
+import nodemailer from "nodemailer";
+
+const email = process.env.EMAIL;
+const pass = process.env.EMAIL_PASS;
+
+export const transporter = nodemailer.createTransport({
+  service: "gmail",
+  auth: {
+    user: email,
+    pass,
+  },
+});
+
+export const mailOptions = {
+  from: email,
+  to: email,
+};
+```
+
+```
+import { mailOptions, transporter } from "config/nodemailer";
+
+const handler = async (req, res) => {
+  if (req.method === "POST") {
+    const data = req.body;
+
+    console.log(req.body);
+
+    if (!data.naam || !data.email || !data.leeftijd || !data.workshop) {
+      res.status(400).json({ message: "Bad request" });
+    }
+
+    try {
+      await transporter.sendMail({
+        ...mailOptions,
+        subject: "Deelnemen workshop",
+        text: "This is a test string",
+        html: `<h1>${data.workshop}</h1><p>Naam:<br>${data.naam}</p><p>email:<br>${data.email}</p><p>leeftijd:<br>${data.leeftijd}</p><p>Workshop die ik wil volgen:<br>${data.workshop} </p>`,
+      });
+    } catch (error) {
+      console.log(error);
+      res.status(400).json({ message: error.message });
+    }
+  }
+
+  res.status(200).json({ message: "form request sent" });
+};
+
+export default handler;
+```
+Bovenstaande code wordt uitgevoerd zodra je de op inschrijven klikt van een workshop. Met behulp van nodemailer wordt er een email verstuurd naar een gmail adres. Als alle inputvelden van de form zijn ingevuld wordt er een template verstuurd met de gegevens van de gebruiker. 
