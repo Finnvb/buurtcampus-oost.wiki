@@ -47,6 +47,12 @@ Als eerste importeer ik de hamburgerMenuNav component, een hamburger animatie va
 
 
 ```
+import { GraphQLClient, gql } from "graphql-request";
+import NavBar from "components/NavBar";
+import Footer from "components/Footer";
+import classes from "../../styles/overviewpage.module.css";
+import Link from "next/link";
+
 function OverviewPage({ stekjes }) {
   return (
     <>
@@ -100,5 +106,6 @@ export async function getStaticProps() {
 }
 
 export default OverviewPage;
+
 ```
 
