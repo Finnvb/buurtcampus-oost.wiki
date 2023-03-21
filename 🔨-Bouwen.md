@@ -1,3 +1,5 @@
+Aan de bouwfase heb ik de meeste tijd besteed tijdens de stage. Omdat plantswap al prototypes had van eerstejaarsstudenten en een styleguide heb ik minder tijd besteed aan de ontwerpfase en kon ik eerder beginnen met bouwen.
+
 Tech-stack
 * React
 * NextJS
