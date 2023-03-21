@@ -42,3 +42,5 @@ function HamburgerMenu() {
 
 export default HamburgerMenu;
 ```
+
+Als eerste importeer ik de hamburgerMenuNav component, een hamburger animatie van hamburger-react en useState van React. UseState is een React Hook waarmee je de state kunt bepalen van een component. Ik maak een const variabele aan genaamd open met een initiële waarde van false. Zodra je op de div klikt met het Hamburger object wordt de setOpen() functie aangeroepen en wordt de waarde van open verandert naar true en wordt de hamburgeranimatie afgespeeld. En als open true is wordt de HamburgerMenuNav component weergegeven.
