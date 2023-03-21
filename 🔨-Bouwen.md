@@ -163,4 +163,4 @@ const handler = async (req, res) => {
 
 export default handler;
 ```
-Bovenstaande code wordt uitgevoerd zodra je de op inschrijven klikt van een workshop. Met behulp van nodemailer wordt er een email verstuurd naar een gmail adres. Als alle inputvelden van de form zijn ingevuld wordt er een template verstuurd met de gegevens van de gebruiker. 
+Bovenstaande code wordt uitgevoerd zodra je de op inschrijven klikt van een workshop. Met nodemailer zorg ik ervoor dat er een email wordt verstuurd naar een gmail adres. Als alle inputvelden van de form correct zijn ingevuld wordt er een template verstuurd met de gegevens van de gebruiker. Als dat niet zo is wordt er een error status verstuurd. 
