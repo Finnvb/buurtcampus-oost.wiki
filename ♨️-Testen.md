@@ -1,5 +1,3 @@
-Ik heb de website getest op performance en accessibility door een Lighthouse check te doen. Hieronder de resultaten. Om de page load te verbeteren kun je beter images gebruiken met next-gen formats zoals WebP. Deze format maakt beter gebruik van compressie en gebruikt dus minder data consumptie. Nog een manier om de performance te verbeteren is om expliciet de width en height van images aan te geven om layout shifts te voorkomen. Voor accessibility heb ik een score van 100. Zo hebben alle images een alt attribuut, heeft Document een <title> element en zijn alle links te bereiken met de tabtoets.
-
 Tijdens de testfase heb ik de website getest op performance en accessibility. Dit heb ik gedaan met behulp van een Lighthouse check. Hieronder vind je de resultaten.
 
 Qua performance valt er nog wat te winnen als de images worden geoptimaliseerd. Zo kan ik de images gebruiken met next-gen formats zoals WebP en AVIF. Deze image formats worden beter gecomprimeerd dan jpeg en png wat ervoor zorgt dat de bestanden kleiner zijn. Verder kan ik expliciet de width en height meegeven aan images voor betere performance. Ook kan ik de `next/image` component gebruiken om de juiste size in te stellen.
@@ -21,7 +19,7 @@ Qua performance valt er nog wat te winnen als de images worden geoptimaliseerd. 
 
 ## accessibility 
 
-Punten waar ik de accessibility van mijn website kan verbeteren: Aan alle images een alt attribuut meegeven. Ik dacht dat ik dit al had gedaan maar ik had de alt tag niet goed meegegeven. Er ontbreekt nog een `<title>` element aan het document. Title is belangrijk omdat het screenreaders een overzicht van de pagina geeft en als je website een title element heeft kunnen gebruikers zien of je website relevant voor hen is als ze een search engine gebruiken zoals google. Verder had ik in de navbar een <ul> gebruikt zonder <li> elementen. 
+Punten waar ik de accessibility van mijn website kan verbeteren: Aan alle images een alt attribuut meegeven. Ik dacht dat ik dit al had gedaan maar ik had de alt tag niet goed meegegeven. Er ontbreekt nog een `<title>` element aan het document. Title is belangrijk omdat het screenreaders een overzicht van de pagina geeft en als je website een title element heeft kunnen gebruikers zien of je website relevant voor hen is als ze een search engine gebruiken zoals google. Verder had ik in de navbar een <ul> gebruikt zonder <li> elementen. Ook heb ik gekeken of alle links en inputvelden bereikbaar zijn met de tab-toets. 
 
 ### Homepage
 ![afbeelding](https://user-images.githubusercontent.com/26089533/226590059-afdeb25f-50ec-4410-a821-e6e8d58b841a.png)
