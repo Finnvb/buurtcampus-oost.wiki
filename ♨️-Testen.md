@@ -19,7 +19,7 @@ Qua performance valt er nog wat te winnen als de images worden geoptimaliseerd. 
 
 ## accessibility 
 
-Punten waar ik de accessibility van mijn website kan verbeteren: Aan alle images een alt attribuut meegeven. Ik dacht dat ik dit al had gedaan maar ik had de alt tag niet goed meegegeven. Er ontbreekt nog een `<title>` element aan het document. Title is belangrijk omdat het screenreaders een overzicht van de pagina geeft en als je website een title element heeft kunnen gebruikers zien of je website relevant voor hen is als ze een search engine gebruiken zoals google. Verder had ik in de navbar een <ul> gebruikt zonder <li> elementen. Ook heb ik gekeken of alle links en inputvelden bereikbaar zijn met de tab-toets. 
+Punten waar ik de accessibility van mijn website kan verbeteren: Aan alle images een alt attribuut meegeven. Ik dacht dat ik dit al had gedaan maar ik had de alt tag niet goed meegegeven. Er ontbreekt nog een `<title>` element aan het document. Title is belangrijk omdat het screenreaders een overzicht van de pagina geeft en als je website een title element heeft kunnen gebruikers zien of je website relevant voor hen is als ze een search engine gebruiken zoals google. Verder had ik in de navbar een <ul> gebruikt zonder <li> elementen. Ook heb ik gekeken of alle links en inputvelden bereikbaar zijn met de tab-toets. Na deze punten te hebben aangepast kreeg ik een accessibility score van 100.
 
 ### Homepage
 ![afbeelding](https://user-images.githubusercontent.com/26089533/226590059-afdeb25f-50ec-4410-a821-e6e8d58b841a.png)
