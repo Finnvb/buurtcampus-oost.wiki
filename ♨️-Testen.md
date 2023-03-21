@@ -3,11 +3,11 @@ Ik heb de website getest op performance en accessibility door een Lighthouse che
 Tijdens de testfase heb ik de website getest op performance en accessibility. Dit heb ik gedaan met behulp van een Lighthouse check. Hieronder vind je de resultaten. 
 
 
-<img src="https://user-images.githubusercontent.com/26089533/226582945-4e6ff86b-cd24-4f36-af83-42b92feb6829.png" width="300px"/>
+<img src="https://user-images.githubusercontent.com/26089533/226582945-4e6ff86b-cd24-4f36-af83-42b92feb6829.png" width="500px"/>
 
-<img src="https://user-images.githubusercontent.com/26089533/226584147-35378867-84cf-4c52-8d12-a885373d6214.png" width="300px"/>
+<img src="https://user-images.githubusercontent.com/26089533/226584147-35378867-84cf-4c52-8d12-a885373d6214.png" width="500px"/>
 
-<img src="https://user-images.githubusercontent.com/26089533/226584545-46bb3abe-0af1-4c12-a397-819b37ac300e.png" width="300px"/>
+<img src="https://user-images.githubusercontent.com/26089533/226584545-46bb3abe-0af1-4c12-a397-819b37ac300e.png" width="500px"/>
 
 
 
