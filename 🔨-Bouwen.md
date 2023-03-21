@@ -12,8 +12,8 @@ NextJS is een light framework dat bovenop React is gebouwd door Vercel en dat he
 
 Hygraph is een headless contentmanagementsysteem waarmee je API's kunt bouwen. Het wordt gebruikt om content te creëren voor webapplicaties. Je gebruikt GraphQL om queries te schrijven. Met deze queries kun je specifieker aangeven wat voor data je precies wilt fetchen van hygraph.
 
-### Code voorbeelden
-Hieronder een aantal code snippets met uitleg.
+## Code voorbeelden
+Hieronder een aantal code snippets met uitleg:
 
 ```
 import HamburgerMenuNav from "./HamburgerMenuNav";
@@ -44,3 +44,61 @@ export default HamburgerMenu;
 ```
 
 Als eerste importeer ik de hamburgerMenuNav component, een hamburger animatie van hamburger-react en useState van React. UseState is een React Hook waarmee je de state kunt bepalen van een component. Ik maak een const variabele aan genaamd open met een initiële waarde van false. Zodra je op de div klikt met het Hamburger object wordt de setOpen() functie aangeroepen en wordt de waarde van open verandert naar true en wordt de hamburgeranimatie afgespeeld. En als open true is wordt de HamburgerMenuNav component weergegeven.
+
+
+```
+function OverviewPage({ stekjes }) {
+  return (
+    <>
+      <NavBar /> <h1 className={classes.header}>Alle stekjes</h1>
+      <ul className={classes.plantContainer}>
+        {stekjes.map((stekje, i) => (
+          <li key={i}>
+            <Link className={classes.link} href={`overview/${stekje.slug}`}>
+              <div className={classes.plantItem}>
+                <img
+                  className={classes.plantImg}
+                  src={stekje.fotos[0].url}
+                  alt={stekje.fotos.url}
+                />
+                <p>{stekje.naam}</p>
+              </div>
+            </Link>
+          </li>
+        ))}
+      </ul>
+      <Footer />
+    </>
+  );
+}
+
+const graphcms = new GraphQLClient(
+  "https://api-eu-central-1-shared-euc1-02.hygraph.com/v2/clbe0wlb32hx401ui0c2yfm49/master"
+);
+
+const QUERY = gql`
+  query {
+    stekjes {
+      naam
+      slug
+      fotos {
+        url
+      }
+    }
+  }
+`;
+
+export async function getStaticProps() {
+  const { stekjes } = await graphcms.request(QUERY);
+  // console.log(stekjes);
+  return {
+    props: {
+      stekjes,
+    },
+    revalidate: 30,
+  };
+}
+
+export default OverviewPage;
+```
+
