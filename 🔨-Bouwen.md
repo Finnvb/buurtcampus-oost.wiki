@@ -11,3 +11,34 @@ Bij het opnieuw renderen van de UI berekent de VDOM minmale DOM-bewerkingen. Dit
 NextJS is een light framework dat bovenop React is gebouwd door Vercel en dat het gemakkelijk maakt om snelle, server-rendered websites te bouwen. NextJS heeft support voor SSR (Server Side Rendering) en SSG(Static Site Generation). Beide zorgen voor een betere performance van je webapplicatie. Ook heeft NextJS automatic Code Splitting wat ook bijdraagt aan de performance. In NextJS is routing gemakkelijk toe te passen door gewoon een nieuw mapje aan te maken in pages.
 
 Hygraph is een headless contentmanagementsysteem waarmee je API's kunt bouwen. Het wordt gebruikt om content te creëren voor webapplicaties. Je gebruikt GraphQL om queries te schrijven. Met deze queries kun je specifieker aangeven wat voor data je precies wilt fetchen van hygraph.
+
+### Code voorbeelden
+Hieronder een aantal code snippets met uitleg.
+
+`
+import HamburgerMenuNav from "./HamburgerMenuNav";
+import { Squash as Hamburger } from "hamburger-react";
+import { useState } from "react";
+function HamburgerMenu() {
+  const [open, setOpen] = useState(false);
+
+  return (
+    <>
+      <nav className={classes.mobileNav}>
+        <div
+          className={classes.container}
+          onClick={() => {
+            setOpen(!open);
+          }}
+        >
+          <Hamburger size={40} color="#FFFFFF" rounded />
+        </div>
+
+        {open && <HamburgerMenuNav />}
+      </nav>
+    </>
+  );
+}
+
+export default HamburgerMenu;
+`
