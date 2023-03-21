@@ -15,7 +15,7 @@ Hygraph is een headless contentmanagementsysteem waarmee je API's kunt bouwen. H
 ### Code voorbeelden
 Hieronder een aantal code snippets met uitleg.
 
-`
+```
 import HamburgerMenuNav from "./HamburgerMenuNav";
 import { Squash as Hamburger } from "hamburger-react";
 import { useState } from "react";
@@ -41,4 +41,4 @@ function HamburgerMenu() {
 }
 
 export default HamburgerMenu;
-`
+```
