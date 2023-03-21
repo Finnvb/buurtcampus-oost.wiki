@@ -3,6 +3,7 @@ Ik heb de website getest op performance en accessibility door een Lighthouse che
 Tijdens de testfase heb ik de website getest op performance en accessibility. Dit heb ik gedaan met behulp van een Lighthouse check. Hieronder vind je de resultaten. 
 
 
+<img src="https://user-images.githubusercontent.com/26089533/226582945-4e6ff86b-cd24-4f36-af83-42b92feb6829.png" width="200px"/>
 
 ![afbeelding](https://user-images.githubusercontent.com/26089533/226582945-4e6ff86b-cd24-4f36-af83-42b92feb6829.png)
 
@@ -11,4 +12,3 @@ Tijdens de testfase heb ik de website getest op performance en accessibility. Di
 ![afbeelding](https://user-images.githubusercontent.com/26089533/226584545-46bb3abe-0af1-4c12-a397-819b37ac300e.png)
 
 
-![afbeelding](https://user-images.githubusercontent.com/26089533/226583760-dac8d878-8bbe-4d3b-bbf3-371c9cea1d78.png)
