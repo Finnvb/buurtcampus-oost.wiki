@@ -1,6 +1,6 @@
 Tijdens de testfase heb ik de website getest op performance en accessibility. Dit heb ik gedaan met behulp van een Lighthouse check. Hieronder vind je de resultaten.
 
-Qua performance valt er nog wat te winnen als de images worden geoptimaliseerd. Zo kan ik de images gebruiken met next-gen formats zoals WebP en AVIF. Deze image formats worden beter gecomprimeerd dan jpeg en png wat ervoor zorgt dat de bestanden kleiner zijn. Verder kan ik expliciet de width en height meegeven aan images voor betere performance. Ook kan ik de `next/image` component van Next gebruiken om de juiste size in te stellen.
+Qua performance valt er nog wat te winnen als de images worden geoptimaliseerd. Zo kan ik de images gebruiken met next-gen formats zoals WebP en AVIF. Deze image formats worden beter gecomprimeerd dan jpeg en png wat ervoor zorgt dat de bestanden kleiner zijn. Verder kan ik expliciet de width en height meegeven aan images voor betere performance. Ook kan ik de `next/image` component van Next gebruiken om de juiste size in te stellen. Voordelen hiervan zijn kleinere bestanden en dat ze pas worden geladen zodra ze in de viewport verschijnen (Lazy Loading). Nadat ik next/images heb gebruikt voor mijn images is mijn performance verbetert.
 
 
 ## Performance
