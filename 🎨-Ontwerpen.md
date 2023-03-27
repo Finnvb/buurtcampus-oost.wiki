@@ -8,3 +8,6 @@ Wireflow doneerpagina
 
 ![Screenshot 2023-03-20 at 14-39-02 https __buurtcampus-oost vercel app](https://user-images.githubusercontent.com/26089533/226357137-4bed2153-cd9a-4568-8778-86fe68412ef9.png)
 
+## Feedback
+
+In week 7 van de stage heb ik van de opdrachtgever feedback gekregen op de website. Ik heb als feedback gekregen om de tekst aan te passen op een aantal plaatsen. Ook heb ik als feedback gekregen om een flip animatie aan de blauwe vakken te geven bij 'Onze pijlers'. Verder waren ze onder de indruk van de website. Deze feedback heb ik verwerkt in iteratie 2.
