@@ -29,3 +29,25 @@ Punten waar ik de accessibility van mijn website kan verbeteren: Aan alle images
 
 ### Detailpage
 ![afbeelding](https://user-images.githubusercontent.com/26089533/226590617-b5731587-aa61-4d8b-8ed6-a9a3b1fb4f90.png)
+
+
+## User Testing
+
+Bij de OBA heb ik een aantal stagiairs gevraagd of ze mijn website wilden testen. Door met gebruikers te testen kan je tot bepaalde inzichten komen die je website kan verbeteren. Voor de user tests heb ik een aantal scenario's bedacht die de gebruiker moet gaan uitvoeren. Ik heb de scenario's voorgelegd aan de gebruiker en vervolgens geobserveerd hoe de gebruiker het uitvoert. 
+
+### Scenario's
+
+- Je wilt een stekje kunnen inruilen voor een nieuw stekje en wilt weten waar en hoe dit moet. 
+- Je wilt een stekje kunnen doneren aan de OBA en wilt weten hoe je dat moet doen en wat je moet doen.
+- Je wilt je in kunnen schrijven voor een workshop zodat je meer relevante informatie krijgt over bijvoorbeeld hoe je moet stekken.
+- Je wilt meer inzicht krijgen in een bepaald stekje door meer informatie  erover te kunnen lezen.
+- Je wilt weten hoe je in contact kan komen met de OBA en wilt weten waar je moet zijn om een stekje te kunnen inruilen.
+
+### Bevindingen
+
+Bij het doneren van een stekje moet je gegevens invullen die je als gebruiker mogelijk niet weet over het stekje dat je wilt doneren zoals naam en of het stekje giftig is. Een oplossing die ik hiervoor heb bedacht is om aan te geven dat je met behulp van Pl@ntNet kunt achterhalen wat voor plant je in huis hebt. Met Pl@ntNet kun je een foto van je stekje uploaden en dan geeft die aan hoe de plant heet. Verder is het subjectief of een stekje moeilijk of gemakkelijk is om te onderhouden. Dat verschilt per persoon. Over het algemeen waren de scenario's duidelijk en gemakkelijk om uit te voeren. 
+
+Bij het inschrijven van een workshop is het handig om als gebruiker ook een email te ontvangen met informatie over die workshop zoals de tijd en locatie zodat diegene het niet kan vergeten.
+
+
+
