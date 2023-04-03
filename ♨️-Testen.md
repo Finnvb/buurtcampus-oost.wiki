@@ -47,6 +47,6 @@ Bij de OBA heb ik een aantal stagiairs gevraagd of ze mijn website wilden testen
 
 - Bij het doneren van een stekje moet je gegevens invullen die je als gebruiker mogelijk niet weet over het stekje dat je wilt doneren zoals naam en of het stekje giftig is. Een oplossing die ik hiervoor heb bedacht is om aan te geven dat je met behulp van Pl@ntNet kunt achterhalen wat voor plant je in huis hebt. Met Pl@ntNet kun je een foto van je stekje uploaden en dan geeft die aan hoe de plant heet. Verder is het subjectief of een stekje moeilijk of gemakkelijk is om te onderhouden. Dat verschilt per persoon. Over het algemeen waren de scenario's duidelijk en gemakkelijk om uit te voeren. 
 
-- Bij het inschrijven van een workshop is het handig om als gebruiker ook een email te ontvangen met informatie over die workshop zoals de tijd en locatie zodat diegene het niet kan vergeten.
+- Bij het inschrijven van een workshop is het handig om als gebruiker ook een email te ontvangen met informatie over die workshop zoals de tijd en locatie zodat de gebruiker het niet kan vergeten.
 
 
