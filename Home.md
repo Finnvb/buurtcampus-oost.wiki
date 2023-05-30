@@ -1,7 +1,7 @@
 Welkom bij de wiki van Plantswap!🪴
 
 * [🔄 Development Life Cycle](https://github.com/Finnvb/buurtcampus-oost/wiki/%F0%9F%94%84-Development-Life-Cycle)
-
+* [🔄 Development Life Cycle Sprint 20](https://github.com/Finnvb/buurtcampus-oost/wiki/%F0%9F%94%84-Development-Life-Cycle-Sprint-20)
 
 
 ## Navigeer naar:
