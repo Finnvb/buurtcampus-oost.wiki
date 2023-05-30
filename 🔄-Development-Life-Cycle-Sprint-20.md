@@ -8,4 +8,6 @@ Voor mijn individuele opdracht heb ik geen nieuwe ontwerp gemaakt omdat dat niet
 
 # 🗿 Integreren
 Voor het integreren van dit project heb ik weer gebruik gemaakt van [Vercel](https://vercel.com/). Vercel is snel om op te zetten en gemakkelijk om te gebruiken. Om MongoDB te kunnen gebruiken voor het opslaan van users moest ik een nieuwe environment variable toevoegen. Deze variable bevat de URL van de database waar verbinding mee wordt gemaakt.
+
+[Live versie](https://buurtcampus-oost.vercel.app/)
 # ♨️ Testen
