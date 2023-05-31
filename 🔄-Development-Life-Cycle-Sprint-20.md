@@ -21,6 +21,20 @@ Als isLogin false is (aanmeldingsmodus), probeert het een nieuwe gebruiker aan t
 
 [Auth-Form code](https://github.com/Finnvb/buurtcampus-oost/blob/main/plantswap/components/auth/auth-form.js)
 
+Signup.js is een server-side handler functie verantwoordelijk voor het afhandelen van een POST request. Als eerste worden de functies hashPassword en en connectToDatabase geïmporteerd. hashPassword zorgt ervoor dat de ingevoerd password wordt omgezet in een reeks van letters en cijfers. En connectToDatabase maakt verbinding met de database op MongoDB. Via de parameters krijgt de handler functie toegang tot de request en response object.  Als de method die de req meestuurd geen POST request is wordt de code vroegtijdig gestopt. 
+Vervolgens worden de email- en password-velden uit de data-variabele gedestructureerd en toegewezen aan afzonderlijke variabelen.
+De email en password waardes worden met destructuring uit de data variabele gehaald. En wordt er validatie uitgevoerd op de variabelen. Er wordt gekeken of password langer is dan 7 tekens, of de email een “@” bevat etc. Als dit niet het geval is wordt er een JSON response code gestuurd met een statuscode van 422 (invalid input). 
+Er wordt verbinding gemaakt met de database door connectToDatabase aan te roepen. Het returnt een MongoDB-client die wordt opgeslagen in de client variabele. Met behulp van de client variabele wordt er toegang verkregen tot de database via client.db().
+Er wordt gezocht naar een bestaande gebruiker met behulp van de findOne method van de users-collectie in de database. 
+Als er al een gebruiker bestaat, wordt er een JSON response teruggestuurd met de bericht “User already exists”.
+	Als er geen bestaande gebruiker is, wordt het wachtwoord gehasht met behulp van      hashPassword.
+Er wordt een nieuwe gebruiker gemaakt door de insertOne method op de users collectie in de database aan te roepen. De email en het gehashte password worden in de database opgeslagen.
+De databaseverbinding wordt vervolgens gesloten door client.close() aan te roepen.
+
+[signup handler code](https://github.com/Finnvb/buurtcampus-oost/blob/main/plantswap/src/pages/api/auth/signup.js)
+[hashPassword](https://github.com/Finnvb/buurtcampus-oost/blob/main/plantswap/lib/auth.js)
+[connectToDatabase ](https://github.com/Finnvb/buurtcampus-oost/blob/main/plantswap/lib/db.js)
+
 
 # 🗿 Integreren
 Voor het integreren van dit project heb ik weer gebruik gemaakt van [Vercel](https://vercel.com/). Vercel is snel om op te zetten en gemakkelijk om te gebruiken. Om MongoDB te kunnen gebruiken voor het opslaan van users moest ik een nieuwe environment variable toevoegen. Deze variable bevat de URL van de database waar verbinding mee wordt gemaakt.
