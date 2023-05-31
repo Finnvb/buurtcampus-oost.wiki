@@ -13,71 +13,13 @@ Als eerste worden de benodigde dependencies geïmporteerd van React en Next en w
     De functie createUser is een asynchrone functie die een POST request stuurt naar endpoint "/api/auth/signup" met de opgegeven e-mail en password. Het verwacht een JSON response en gooit een foutmelding als de response niet succesvol is. 
 In AuthForm worden een aantal const variabelen aangemaakt: isLogin, router, emailInputRef, passwordInputRef. isLogin is een boolean waarde die kijkt of de gebruiker in de inlogmodus zit (true) of de signinmodus (false). Router is een variabele die de instance van Next.js-router opslaat. En als laatste worden twee variabelen aangemaakt die gebruik maken van useRef en zo toegang krijgen tot de waardes die zijn ingevoerd in de inputvelden.
 switchAuthModeHandler is een callback functie die de isLogin variabele verandert als de gebruiker op "Create new account" of "Login with existing account" klikt.
+
 De functie submitHandler is een asynchrone functie die het formulierinzending behandelt wanneer de gebruiker op de knop "Login" of "Create Account" klikt. Met “event.preventDefault()” wordt er voorkomen dat de pagina wordt ververst. Vervolgens worden de waarden opgehaald die door de gebruiker zijn ingevoerd in de inputvelden.
+
 Als isLogin true is (inlogmodus), roept het de signIn-functie aan uit de "next-auth/react" library met de "credentials" provider en de ingevoerde email en password. Als er geen foutmelding is, wordt de gebruiker doorgestuurd naar de homepage met behulp van router.replace("/").
 Als isLogin false is (aanmeldingsmodus), probeert het een nieuwe gebruiker aan te maken door de createUser functie aan te roepen. Het wacht op het resultaat en geeft in de console aan of het succesvol was of niet.
 
-```
-import { useState, useRef } from "react";
-import classes from "./auth-form.module.css";
-
-import { signIn } from "next-auth/react";
-import { useRouter } from "next/router";
-
-async function createUser(email, password) {
-  const response = await fetch("/api/auth/signup", {
-    method: "POST",
-    body: JSON.stringify({ email, password }),
-    headers: {
-      "Content-Type": "application/json",
-    },
-  });
-
-  const data = await response.json();
-
-  if (!response.ok) {
-    throw new Error(data.message || "Something went wrong");
-  }
-
-  return data;
-}
-
-function AuthForm() {
-  const emailInputRef = useRef();
-  const passwordInputRef = useRef();
-  const [isLogin, setIsLogin] = useState(true);
-  const router = useRouter();
-  function switchAuthModeHandler() {
-    setIsLogin((prevState) => !prevState);
-  }
-
-  async function submitHandler(event) {
-    event.preventDefault();
-
-    const enteredEmail = emailInputRef.current.value;
-    const enteredPassword = passwordInputRef.current.value;
-    if (isLogin) {
-      const result = await signIn("credentials", {
-        redirect: false,
-        email: enteredEmail,
-        password: enteredPassword,
-      });
-
-      if (!result.error) {
-        router.replace("/");
-      }
-
-      console.log(result);
-    } else {
-      try {
-        const result = await createUser(enteredEmail, enteredPassword);
-        console.log(result);
-      } catch (error) {
-        console.log(error);
-      }
-    }
-  }
-```
+[Auth-Form code](https://github.com/Finnvb/buurtcampus-oost/blob/main/plantswap/components/auth/auth-form.js)
 
 
 # 🗿 Integreren
