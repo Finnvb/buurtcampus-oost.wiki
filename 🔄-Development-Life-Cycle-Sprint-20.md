@@ -6,7 +6,7 @@ Voor mijn individuele opdracht heb ik geen nieuwe ontwerp gemaakt omdat dat niet
 
 # 🔨 Bouwen
 
-## account aanmaken/inloggen
+## Account aanmaken/inloggen
 
 `Auth-form` is een component dat ervoor zorgt dat je met een formulier in kan loggen of een account kan aanmaken met authenticatie. 
 Als eerste worden de benodigde dependencies geïmporteerd van React en Next en wordt er een CSS module geïmporteerd voor de styling.
@@ -36,6 +36,13 @@ De databaseverbinding wordt vervolgens gesloten door `client.close()` aan te roe
 [hashPassword](https://github.com/Finnvb/buurtcampus-oost/blob/main/plantswap/lib/auth.js)
 
 [connectToDatabase ](https://github.com/Finnvb/buurtcampus-oost/blob/main/plantswap/lib/db.js)
+
+Als je eenmaal een account hebt aangemaakt en bent ingelogd krijg je toegang tot de profilepage. Hier kun je je gegevens terugvinden zoals je email en kun je je favoriete stekjes terugvinden.
+
+## Filter
+
+
+
 
 
 # 🗿 Integreren
