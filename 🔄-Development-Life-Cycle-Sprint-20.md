@@ -48,11 +48,25 @@ Het filterarray bevat de filteropties ("Makkelijk" en "Uitdagend").
 
 Wanneer op een filterknop wordt geklikt wordt `handleFilterButtonClick` aangeroepen, deze functie controleert of de geselecteerde categorie al in de array selectedFilters staat. Als dat zo is, wordt de categorie uit de array verwijderd; anders voegt het de categorie toe aan de array.
 De useEffect hook wordt gebruikt om de functie filterItems te activeren wanneer de status van selectedFilters verandert.
-De `filterItems` functie filtert de `stekjes array` op basis van de geselecteerde filters. Als een filter geselecteerd is wordt de stekjes-array gefilterd op basis van de categorienaam. De tempItems array wordt vervolgens met de flat method tot een enkele array gemaakt met gefilterde items. 
+De `filterItems` functie filtert de `stekjes array` op basis van de geselecteerde filters. Als een filter geselecteerd is wordt de stekjes array gefilterd op basis van de categorienaam. De `tempItems` array wordt vervolgens met de flat method tot een enkele array gemaakt met gefilterde stekjes. 
 In de return worden de gefilterde items weergegeven in de UI. 
 
 [Filter code](https://github.com/Finnvb/buurtcampus-oost/blob/main/plantswap/src/pages/overview/index.js)
 
+
+### Dark mode
+
+Het leek mij een leuk idee om een dark mode theme toe te voegen aan Plantswap. Met de `DarkModeToggle` functie zorg ik ervoor dat de voorkeur voor light of dark mode in `localStorage` wordt opgeslagen.
+
+De useState hook wordt gebruikt om de darkMode state bij te houden. Het begint met de waarde false, wat betekent dat de donkere modus niet is ingeschakeld. Er zijn twee useEffect hooks. De eerste hook wordt geactiveerd wanneer de darkMode state verandert. De tweede hook wordt uitgevoerd wanneer het component voor het eerst wordt gemonteerd ("mount" effect).
+
+De `themeCheck` functie controleert de huidige theme en past dark mode toe indien nodig. Deze functie wordt gebruikt door beide useEffect hooks.
+De `themeCheck` functie controleert eerst of er een waarde "dark" is opgeslagen in localStorage. Als dat het geval is, wordt de CSS class "dark" toegevoegd aan het `document.body` element en wordt darkMode ingesteld als true.
+
+Als er geen waarde "dark" is opgeslagen in localStorage, wordt gekeken of het besturingssysteem van de gebruiker de voorkeur geeft aan een donker kleurenschema. Dit wordt gecontroleerd met behulp van de window.matchMedia methode en de media-query "(prefers-color-scheme: dark)". Als het besturingssysteem de donkere modus verkiest, wordt de CSS class "dark" toegevoegd aan het document.body element en wordt darkMode ingesteld als true.
+Als geen van beide voorwaarden waar is, wordt de CSS-classe "dark" verwijderd van het document.body element en wordt darkMode ingesteld als false.
+
+[DarkModeToggle code](https://github.com/Finnvb/buurtcampus-oost/blob/main/plantswap/lib/darkMode.js)
 
 # 🗿 Integreren
 Voor het integreren van dit project heb ik weer gebruik gemaakt van [Vercel](https://vercel.com/). Vercel is snel om op te zetten en gemakkelijk om te gebruiken. Om MongoDB te kunnen gebruiken voor het opslaan van users moest ik een nieuwe environment variable toevoegen. Deze variable bevat de URL van de database waar verbinding mee wordt gemaakt.
