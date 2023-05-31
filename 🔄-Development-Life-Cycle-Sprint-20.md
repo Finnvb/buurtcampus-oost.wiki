@@ -8,28 +8,28 @@ Voor mijn individuele opdracht heb ik geen nieuwe ontwerp gemaakt omdat dat niet
 
 ## account aanmaken/inloggen
 
-`Auth-form` is een component dat ervoor zorgt dat je met een formulier in kan loggen en/of een account kan aanmaken met authenticatie. 
+`Auth-form` is een component dat ervoor zorgt dat je met een formulier in kan loggen of een account kan aanmaken met authenticatie. 
 Als eerste worden de benodigde dependencies geïmporteerd van React en Next en wordt er een CSS module geïmporteerd voor de styling.
-    De functie createUser is een asynchrone functie die een POST request stuurt naar endpoint "/api/auth/signup" met de opgegeven e-mail en password. Het verwacht een JSON response en gooit een foutmelding als de response niet succesvol is. 
-In AuthForm worden een aantal const variabelen aangemaakt: isLogin, router, emailInputRef, passwordInputRef. isLogin is een boolean waarde die kijkt of de gebruiker in de inlogmodus zit (true) of de signinmodus (false). Router is een variabele die de instance van Next.js-router opslaat. En als laatste worden twee variabelen aangemaakt die gebruik maken van useRef en zo toegang krijgen tot de waardes die zijn ingevoerd in de inputvelden.
-switchAuthModeHandler is een callback functie die de isLogin variabele verandert als de gebruiker op "Create new account" of "Login with existing account" klikt.
+De functie `createUser` is een asynchrone functie die een `POST request` stuurt naar endpoint "/api/auth/signup" met de opgegeven e-mail en password. Het verwacht een JSON response en gooit een foutmelding als de response niet succesvol is. 
+In AuthForm worden een aantal const variabelen aangemaakt: `isLogin`, `router`, `emailInputRef`, `passwordInputRef`. isLogin is een boolean waarde die kijkt of de gebruiker in de inlogmodus zit (true) of de signinmodus (false). Router is een variabele die de instance van Next.js-router opslaat. En als laatste worden twee variabelen aangemaakt die gebruik maken van useRef en zo toegang krijgen tot de waardes die zijn ingevoerd in de inputvelden.
+`switchAuthModeHandler` is een callback functie die de isLogin variabele verandert als de gebruiker op "Create new account" of "Login with existing account" klikt.
 
-De functie submitHandler is een asynchrone functie die het formulierinzending behandelt wanneer de gebruiker op de knop "Login" of "Create Account" klikt. Met “event.preventDefault()” wordt er voorkomen dat de pagina wordt ververst. Vervolgens worden de waarden opgehaald die door de gebruiker zijn ingevoerd in de inputvelden.
+De functie `submitHandler` is een asynchrone functie die het formulierinzending behandelt wanneer de gebruiker op de knop "Login" of "Create Account" klikt. Met `event.preventDefault()` wordt er voorkomen dat de pagina wordt ververst. Vervolgens worden de waarden opgehaald die door de gebruiker zijn ingevoerd in de inputvelden.
 
-Als isLogin true is (inlogmodus), roept het de signIn-functie aan uit de "next-auth/react" library met de "credentials" provider en de ingevoerde email en password. Als er geen foutmelding is, wordt de gebruiker doorgestuurd naar de homepage met behulp van router.replace("/").
-Als isLogin false is (aanmeldingsmodus), probeert het een nieuwe gebruiker aan te maken door de createUser functie aan te roepen. Het wacht op het resultaat en geeft in de console aan of het succesvol was of niet.
+Als isLogin true is (inlogmodus), roept het de signIn functie aan uit de "next-auth/react" library met de "credentials" provider en de ingevoerde email en password. Als er geen foutmelding is, wordt de gebruiker doorgestuurd naar de homepage met behulp van router.replace("/").
+Als isLogin false is (aanmeldingsmodus), probeert het een nieuwe gebruiker aan te maken door de `createUser` functie aan te roepen. Het wacht op het resultaat en geeft in de console aan of het succesvol was of niet.
 
 [Auth-Form code](https://github.com/Finnvb/buurtcampus-oost/blob/main/plantswap/components/auth/auth-form.js)
 
-Signup.js is een server-side handler functie verantwoordelijk voor het afhandelen van een POST request. Als eerste worden de functies hashPassword en en connectToDatabase geïmporteerd. hashPassword zorgt ervoor dat de ingevoerd password wordt omgezet in een reeks van letters en cijfers. En connectToDatabase maakt verbinding met de database op MongoDB. Via de parameters krijgt de handler functie toegang tot de request en response object.  Als de method die de req meestuurd geen POST request is wordt de code vroegtijdig gestopt. 
-Vervolgens worden de email- en password-velden uit de data-variabele gedestructureerd en toegewezen aan afzonderlijke variabelen.
-De email en password waardes worden met destructuring uit de data variabele gehaald. En wordt er validatie uitgevoerd op de variabelen. Er wordt gekeken of password langer is dan 7 tekens, of de email een “@” bevat etc. Als dit niet het geval is wordt er een JSON response code gestuurd met een statuscode van 422 (invalid input). 
-Er wordt verbinding gemaakt met de database door connectToDatabase aan te roepen. Het returnt een MongoDB-client die wordt opgeslagen in de client variabele. Met behulp van de client variabele wordt er toegang verkregen tot de database via client.db().
-Er wordt gezocht naar een bestaande gebruiker met behulp van de findOne method van de users-collectie in de database. 
+`Signup.js` is een server-side handler functie verantwoordelijk voor het afhandelen van een POST request. Als eerste worden de functies `hashPassword` en en `connectToDatabase` geïmporteerd. hashPassword zorgt ervoor dat de ingevoerd password wordt omgezet in een reeks van letters en cijfers. En connectToDatabase maakt verbinding met de database op `MongoDB`. Via de parameters krijgt de handler functie toegang tot de `request` en `response` object.  Als de method die de req meestuurd geen POST request is wordt de code vroegtijdig gestopt. 
+
+De email en password waardes worden met `destructuring` uit de `data` variabele gehaald. En wordt er validatie uitgevoerd op de variabelen. Er wordt gekeken of password langer is dan 7 tekens, of de email een “@” bevat etc. Als dit niet het geval is wordt er een JSON response code gestuurd met een statuscode van 422 (invalid input). 
+Er wordt verbinding gemaakt met de database door connectToDatabase aan te roepen. Het returnt een `MongoDB-client` die wordt opgeslagen in de client variabele. Met behulp van de `client` variabele wordt er toegang verkregen tot de database via `client.db()`.
+Er wordt gezocht naar een bestaande gebruiker met behulp van de `findOne` method van de `users collectie` in de database. 
 Als er al een gebruiker bestaat, wordt er een JSON response teruggestuurd met de bericht “User already exists”.
-	Als er geen bestaande gebruiker is, wordt het wachtwoord gehasht met behulp van      hashPassword.
-Er wordt een nieuwe gebruiker gemaakt door de insertOne method op de users collectie in de database aan te roepen. De email en het gehashte password worden in de database opgeslagen.
-De databaseverbinding wordt vervolgens gesloten door client.close() aan te roepen.
+Als er geen bestaande gebruiker is, wordt het wachtwoord gehasht met behulp van `hashPassword`.
+Er wordt een nieuwe gebruiker gemaakt door de `insertOne` method op de users collectie in de database aan te roepen. De email en het gehashte password worden in de `database` opgeslagen.
+De databaseverbinding wordt vervolgens gesloten door `client.close()` aan te roepen.
 
 [signup handler code](https://github.com/Finnvb/buurtcampus-oost/blob/main/plantswap/src/pages/api/auth/signup.js)
 
