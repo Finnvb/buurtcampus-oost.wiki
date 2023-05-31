@@ -6,7 +6,7 @@ Voor mijn individuele opdracht heb ik geen nieuwe ontwerp gemaakt omdat dat niet
 
 # 🔨 Bouwen
 
-## Account aanmaken/inloggen
+### Account aanmaken/inloggen
 
 `Auth-form` is een component dat ervoor zorgt dat je met een formulier in kan loggen of een account kan aanmaken met authenticatie. 
 Als eerste worden de benodigde dependencies geïmporteerd van React en Next en wordt er een CSS module geïmporteerd voor de styling.
@@ -39,10 +39,19 @@ De databaseverbinding wordt vervolgens gesloten door `client.close()` aan te roe
 
 Als je eenmaal een account hebt aangemaakt en bent ingelogd krijg je toegang tot de profilepage. Hier kun je je gegevens terugvinden zoals je email en kun je je favoriete stekjes terugvinden.
 
-## Filter
+### Filter
 
+Op de overviewpage vind je een overzicht van alle stekjes. Om specifieker te zoeken naar een stekje heb ik een filter toegevoegd. Zo kun je filteren op moeilijkheidsgraad. Ook kun je zoeken naar een bepaald stekje door de naam van dat stekje in te typen. 
 
+De selectedFilters state vertegenwoordigt de geselecteerde filteropties en de filteredItems state vertegenwoordigt de items die overeenkomen met de geselecteerde filters.
+Het filterarray bevat de filteropties ("Makkelijk" en "Uitdagend").
 
+Wanneer op een filterknop wordt geklikt wordt `handleFilterButtonClick` aangeroepen, deze functie controleert of de geselecteerde categorie al in de array selectedFilters staat. Als dat zo is, wordt de categorie uit de array verwijderd; anders voegt het de categorie toe aan de array.
+De useEffect hook wordt gebruikt om de functie filterItems te activeren wanneer de status van selectedFilters verandert.
+De `filterItems` functie filtert de `stekjes array` op basis van de geselecteerde filters. Als een filter geselecteerd is wordt de stekjes-array gefilterd op basis van de categorienaam. De tempItems array wordt vervolgens met de flat method tot een enkele array gemaakt met gefilterde items. 
+In de return worden de gefilterde items weergegeven in de UI. 
+
+[Filter code](https://github.com/Finnvb/buurtcampus-oost/blob/main/plantswap/src/pages/overview/index.js)
 
 
 # 🗿 Integreren
