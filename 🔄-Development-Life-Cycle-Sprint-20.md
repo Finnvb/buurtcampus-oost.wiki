@@ -8,7 +8,7 @@ Voor mijn individuele opdracht heb ik geen nieuwe ontwerp gemaakt omdat dat niet
 
 ## account aanmaken/inloggen
 
-Onderstaande code is een component dat ervoor zorgt dat je met een formulier in kan loggen en/of een account kan aanmaken met authenticatie. 
+Auth-form is een component dat ervoor zorgt dat je met een formulier in kan loggen en/of een account kan aanmaken met authenticatie. 
 Als eerste worden de benodigde dependencies geïmporteerd van React en Next en wordt er een CSS module geïmporteerd voor de styling.
     De functie createUser is een asynchrone functie die een POST request stuurt naar endpoint "/api/auth/signup" met de opgegeven e-mail en password. Het verwacht een JSON response en gooit een foutmelding als de response niet succesvol is. 
 In AuthForm worden een aantal const variabelen aangemaakt: isLogin, router, emailInputRef, passwordInputRef. isLogin is een boolean waarde die kijkt of de gebruiker in de inlogmodus zit (true) of de signinmodus (false). Router is een variabele die de instance van Next.js-router opslaat. En als laatste worden twee variabelen aangemaakt die gebruik maken van useRef en zo toegang krijgen tot de waardes die zijn ingevoerd in de inputvelden.
