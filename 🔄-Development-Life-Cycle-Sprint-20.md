@@ -77,12 +77,9 @@ In sprint 20 is er een nieuwe pagina bijgekomen, namelijk de profielpagina. Ik h
 
 ## Performance
 
-![afbeelding](https://github.com/Finnvb/buurtcampus-oost/assets/26089533/56d46dda-a282-4ce3-999f-459c0fb0230e)
 <img width="600px" src="https://github.com/Finnvb/buurtcampus-oost/assets/26089533/56d46dda-a282-4ce3-999f-459c0fb0230e"/>
 <img width="600px" src="https://github.com/Finnvb/buurtcampus-oost/assets/26089533/c3af7749-ff62-499d-9e02-a8a97dff1b03"/>
-![afbeelding](https://github.com/Finnvb/buurtcampus-oost/assets/26089533/c3af7749-ff62-499d-9e02-a8a97dff1b03)
-
 
 ## accessibility 
 <img width="600px" src="https://github.com/Finnvb/buurtcampus-oost/assets/26089533/5d244ce0-66ce-4b97-8001-fad0b9e11a81"/>
-![afbeelding](https://github.com/Finnvb/buurtcampus-oost/assets/26089533/5d244ce0-66ce-4b97-8001-fad0b9e11a81)
+
