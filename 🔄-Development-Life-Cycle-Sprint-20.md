@@ -75,16 +75,33 @@ Voor het integreren van dit project heb ik weer gebruik gemaakt van [Vercel](htt
 # ♨️ Testen
 In sprint 20 is er een nieuwe pagina bijgekomen, namelijk de profielpagina. Ik heb deze pagina getest op performance en accessibility door middel van een Lighthouse check.
 
-## Performance
+### Performance
 
 De performance kan nog worden verbeterd door te kijken naar hoe de Largest Contentful Paint(LCP) wordt ingeladen. Nu worden de images van favorieten met  lazy loading gerenderd wat ervoor zorgt dat de inhoud van de LCP wordt vertraagd. Door lazy loading te optimaliseren wordt de LCP sneller ingeladen. Ook door te kijken naar back/forward cache (bfcache) kan de performance verbetert worden. Dit zorgt voor een snellere navigatie tussen pagina's.
 
 <img width="600px" src="https://github.com/Finnvb/buurtcampus-oost/assets/26089533/56d46dda-a282-4ce3-999f-459c0fb0230e"/>
 <img width="600px" src="https://github.com/Finnvb/buurtcampus-oost/assets/26089533/c3af7749-ff62-499d-9e02-a8a97dff1b03"/>
 
-## accessibility 
+### Accessibility 
 
 De accessibility kan nog verbeterd worden door de kleurcontrast van de oranje navlinks op de groene achtergrond te verbeteren. Ik heb de oranje navlinks verandert naar wit. Ook heb ik getest of alle links bereikbaar zijn met de tabtoets. De button waarmee je verandert naar dark mode werd overgeslagen aangezien het een label was. Dit heb ik verandert naar een button.
 
 <img width="600px" src="https://github.com/Finnvb/buurtcampus-oost/assets/26089533/5d244ce0-66ce-4b97-8001-fad0b9e11a81"/>
+
+### User Testing
+
+Ik heb ook een aantal user tests uitgevoerd. Ik heb aan een aantal mensen gevraagd of zij mijn website willen testen. Voor de user tests heb ik een aantal scenario's bedacht die de gebruiker moet gaan uitvoeren. Ik heb de scenario's voorgelegd aan de gebruiker en vervolgens geobserveerd hoe de gebruiker het uitvoert. 
+
+### Scenario's
+
+- Je wilt een account kunnen aanmaken en in kunnen loggen met dat account.
+- Je wilt een stekje kunnen toevoegen aan je favorieten en die kunnen terugvinden in je profiel.
+- Je wilt de thema kunnen veranderen van light naar dark mode.
+
+
+### Bevindingen
+
+- Bij het aanmaken van een account wordt niet aangegeven of het gelukt is of niet. Er moet feedback komen naar de gebruiker of een account wel of niet met succes is aangemaakt. 
+- Hetzelfde geldt zodra je op de button `add to favorites` klikt. Laat aan de gebruiker weten dat een stekje is toegevoegd aan je favorieten.
+- Het veranderen van thema was makkelijk om uit te voeren. De dark mode theme kon er beter uitzien qua kleuren.
 
