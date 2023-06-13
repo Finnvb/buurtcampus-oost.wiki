@@ -84,7 +84,7 @@ De performance kan nog worden verbeterd door te kijken naar hoe de Largest Conte
 
 ## accessibility 
 
-De accessibility kan nog verbeterd worden door de kleurcontrast van de oranje navlinks op de groene achtergrond te verbeteren. Dit heb ik aangepast.
+De accessibility kan nog verbeterd worden door de kleurcontrast van de oranje navlinks op de groene achtergrond te verbeteren. Ik heb de oranje navlinks verandert naar wit. Ook heb ik getest of alle links bereikbaar zijn met de tabtoets. De button waarmee je verandert naar dark mode werd overgeslagen aangezien het een label was. Dit heb ik verandert naar een button.
 
 <img width="600px" src="https://github.com/Finnvb/buurtcampus-oost/assets/26089533/5d244ce0-66ce-4b97-8001-fad0b9e11a81"/>
 
