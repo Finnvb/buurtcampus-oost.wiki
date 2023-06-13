@@ -74,3 +74,13 @@ Voor het integreren van dit project heb ik weer gebruik gemaakt van [Vercel](htt
 [Live versie](https://buurtcampus-oost.vercel.app/)
 # ♨️ Testen
 In sprint 20 is er een nieuwe pagina bijgekomen, namelijk de profielpagina. Ik heb deze pagina getest op performance en accessibility door middel van een Lighthouse check.
+
+## Performance
+
+![afbeelding](https://github.com/Finnvb/buurtcampus-oost/assets/26089533/56d46dda-a282-4ce3-999f-459c0fb0230e)
+![afbeelding](https://github.com/Finnvb/buurtcampus-oost/assets/26089533/c3af7749-ff62-499d-9e02-a8a97dff1b03)
+
+
+## accessibility 
+
+![afbeelding](https://github.com/Finnvb/buurtcampus-oost/assets/26089533/5d244ce0-66ce-4b97-8001-fad0b9e11a81)
