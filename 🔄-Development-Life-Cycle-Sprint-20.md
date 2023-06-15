@@ -6,7 +6,7 @@ In sprint 20 heb ik voor mijn individuele opdracht verder gewerkt aan Plantswap.
 Na de analysefase ben ben ik de ontwerpfase ingegaan. Omdat er met de profielpagina een nieuwe pagina bij is gekomen, heb ik daarvoor een ontwerp gemaakt. Ik heb eerst met pen en papier een schets gemaakt daarna ben ik in Figma verder gegaan. Voor mijn teamopdracht, Shoesight, heb ik meer schetsen en ontwerpen gemaakt omdat dat project nog in de beginfase zit. De opdrachtgever had namelijk nog geen goed beeld van hoe de website er uit moet komen te zien. 
 
 ### Analoge schets
-<img height="300" src="https://github.com/Finnvb/buurtcampus-oost/assets/26089533/f1d55392-1162-41dd-b76d-036f74a83484">
+<img height="450" src="https://github.com/Finnvb/buurtcampus-oost/assets/26089533/f1d55392-1162-41dd-b76d-036f74a83484">
 
 ### Figma prototype
 [Plants Swap profielpagina](https://www.figma.com/proto/3Rbg5OhR9FxrMH6mKOt7oA/Plant-Swap?type=design&node-id=1-2&scaling=min-zoom&page-id=0%3A1)
