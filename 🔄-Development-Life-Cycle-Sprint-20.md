@@ -1,8 +1,16 @@
 # 🔎 Analyseren
 In sprint 20 heb ik voor mijn individuele opdracht verder gewerkt aan Plantswap. Ik heb gekeken welke issues nog openstaan waar ik aan kan gaan werken deze sprint. Deze issues heb ik gerangschikt op prioriteit volgens de Moscow-principe zodat ik weet welke issues meer van belang zijn en welke minder. Vervolgens heb ik deze issues toegevoegd aan het project board.
- Ook heb ik een aantal nieuwe issues toegevoegd zoals een account kunnen aanmaken en in kunnen loggen en het  toevoegen van een dark mode. Omdat ik dit nog niet eerder had gedaan en het mij een uitdaging leek.
+ Ook heb ik een aantal nieuwe issues toegevoegd zoals een account kunnen aanmaken en in kunnen loggen en het toevoegen van een dark mode. Omdat ik dit nog niet eerder had gedaan en het mij een uitdaging leek.
+
 # 🎨 Ontwerpen
-Voor mijn individuele opdracht heb ik geen nieuwe ontwerp gemaakt omdat dat niet echt nodig was. Na de analysefase ben ik gelijk de bouwfase ingegaan. Voor mijn teamopdracht, Shoesight, ben ik veel meer bezig geweest met schetsen en ontwerpen omdat dat project nog in de beginfase zit. De opdrachtgever had namelijk nog geen goed beeld van hoe de website er uit moet komen te zien. 
+Na de analysefase ben ben ik de ontwerpfase ingegaan. Omdat er met de profielpagina een nieuwe pagina bij is gekomen, heb ik daarvoor een ontwerp gemaakt. Ik heb eerst met pen en papier een schets gemaakt daarna ben ik in Figma verder gegaan. Voor mijn teamopdracht, Shoesight, heb ik meer schetsen en ontwerpen gemaakt omdat dat project nog in de beginfase zit. De opdrachtgever had namelijk nog geen goed beeld van hoe de website er uit moet komen te zien. 
+
+### Analoge schets
+![20230615_133105](https://github.com/Finnvb/buurtcampus-oost/assets/26089533/f1d55392-1162-41dd-b76d-036f74a83484)
+
+### Figma prototype
+[Plants Swap profielpagina](https://www.figma.com/proto/3Rbg5OhR9FxrMH6mKOt7oA/Plant-Swap?type=design&node-id=1-2&scaling=min-zoom&page-id=0%3A1)
+
 
 # 🔨 Bouwen
 
